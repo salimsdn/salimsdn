@@ -1,26 +1,55 @@
+<div align="center">
+
 # Hi, I'm Salim 👋
 
-**Economics student · Indie game developer · Python builder**
+### Economics Student · Researcher · Indie Game Developer
 
-I combine economic thinking with code to build simulations, game tools, and interactive worlds.
+[![Economic Butterfly](https://img.shields.io/badge/Economic_Butterfly-Agent_Based_Model-6C63FF?style=for-the-badge)](https://github.com/salimsdn/Economic-butterfly)
+[![Godot Audit](https://img.shields.io/badge/Godot_Audit-PCK_Security_Tool-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)](https://github.com/salimsdn/Godot-audit)
 
-## What I'm working on
+</div>
 
-- 🎮 **[Years of Lead](https://github.com/salimsdn/YearsOfLead)** — a grand strategy 2D game
-- 🧭 **[Godot Audit](https://github.com/salimsdn/Godot-audit)** — a zero-dependency CLI for auditing Godot `.pck` exports
-- 🦋 **[Economic Butterfly](https://github.com/salimsdn/Economic-butterfly)** — an agent-based macroeconomic simulation built with Python
+I work at the intersection of **economics, simulation, and software development**. My main focus is economic research, modeling, and building tools that turn theory into interactive systems. I also develop **Years of Lead**, a private grand strategy 2D game.
 
-## Tech
+## 🧭 Current directions
+
+- 📊 Conducting and building tools for **economic research**
+- 🦋 Developing agent-based macroeconomic simulations
+- 🎮 Designing and programming my indie grand strategy game
+- 🔐 Creating practical security and integrity tools for game exports
+
+## 🛠️ Languages & tools
+
+**Core workflow**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## GitHub activity
+**Growing proficiency**
+
+![C++](https://img.shields.io/badge/C++-Beginner_to_Intermediate-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-Beginner_to_Intermediate-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+
+## 🚀 Featured projects
+
+| Project | Focus | Stack |
+| --- | --- | --- |
+| [**Economic Butterfly**](https://github.com/salimsdn/Economic-butterfly) | Agent-based macroeconomic simulation | Python |
+| [**Godot Audit**](https://github.com/salimsdn/Godot-audit) | Auditing Godot `.pck` exports for exposed assets and integrity risks | Python |
+| **Years of Lead** | Private grand strategy 2D game | Godot |
+
+## 📈 GitHub activity
+
+<div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=salimsdn&show_icons=true&theme=tokyonight&hide_border=true)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=salimsdn&layout=compact&theme=tokyonight&hide_border=true)
 
-## Let's connect
+</div>
 
-I'm always interested in thoughtful software, economics, simulation, and games.
+## 🤝 Open to
+
+Conversations and collaborations around **economic research, simulation, agent-based models, and indie game development**.
