@@ -6,6 +6,7 @@
 
 [![Economic Butterfly](https://img.shields.io/badge/Economic_Butterfly-Agent_Based_Model-6C63FF?style=for-the-badge)](https://github.com/salimsdn/Economic-butterfly)
 [![Godot Audit](https://img.shields.io/badge/Godot_Audit-PCK_Security_Tool-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)](https://github.com/salimsdn/Godot-audit)
+[![Runtime Intelligence](https://img.shields.io/badge/Runtime_Intelligence-Godot_Monitor-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)](https://github.com/salimsdn/Runtime-Intelligence-)
 
 </div>
 
@@ -17,6 +18,7 @@ I work at the intersection of **economics, simulation, and software development*
 - 🦋 Developing agent-based macroeconomic simulations
 - 🎮 Designing and programming my indie grand strategy game
 - 🔐 Creating practical security and integrity tools for game exports
+- 📈 Building a local-first performance monitor for Godot projects
 
 ## 🛠️ Languages & tools
 
@@ -38,6 +40,7 @@ I work at the intersection of **economics, simulation, and software development*
 | --- | --- | --- |
 | [**Economic Butterfly**](https://github.com/salimsdn/Economic-butterfly) | Agent-based macroeconomic simulation | Python |
 | [**Godot Audit**](https://github.com/salimsdn/Godot-audit) | Auditing Godot `.pck` exports for exposed assets and integrity risks | Python |
+| [**Runtime Intelligence**](https://github.com/salimsdn/Runtime-Intelligence-) | Local-first host and Godot runtime monitoring | Python, GDScript |
 | **Years of Lead** | Private grand strategy 2D game | Godot |
 
 ## 📈 GitHub activity
